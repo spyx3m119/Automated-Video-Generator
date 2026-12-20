@@ -153,7 +153,7 @@
     "@modelcontextprotocol/sdk": "^1.30.0",
     "@remotion/captions": "^4.0.503",
     "@remotion/cli": "^4.0.503",
-    "@remotion/media-utils": "^4.0.503",
+    "@remotion/media-utils": "^4.0.550",
     "@remotion/renderer": "^4.0.503",
     "@remotion/shapes": "^4.0.503",
     "@remotion/paths": "^4.0.503",
